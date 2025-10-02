@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.p-paginator {
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
